@@ -49,7 +49,7 @@ CARA MENJALANKAN - WINDOWS
 -------------------------------------------
 CARA MENJALANKAN - MAC / LINUX
 -------------------------------------------
-1. Extract (unzip) file tangkis-release.zip
+1. Extract (unzip) file docpo-release.zip
 2. Buka aplikasi Terminal
 3. Masuk ke folder hasil extract, contoh:
 
