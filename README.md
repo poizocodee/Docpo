@@ -1,5 +1,5 @@
 ===========================================
- TANGKIS - CARA MENJALANKAN APLIKASI
+ DOCPO  - ALTERNATIF MICROSOFT 365
 ===========================================
 
 Paket ini berisi aplikasi yang sudah siap dijalankan.
